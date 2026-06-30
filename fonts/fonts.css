@@ -1,0 +1,25 @@
+/* SSMNT — Local typefaces
+   Supreme Medium  → display / structural type
+   Poppins Regular → body / interface copy
+   (Only one weight per family is licensed in this kit; hierarchy is built
+    with scale, tracking, colour and opacity rather than extra weights.) */
+
+@font-face {
+  font-family: 'Supreme';
+  src: url('Supreme-Medium.woff2') format('woff2'),
+       url('Supreme-Medium.woff') format('woff'),
+       url('Supreme-Medium.ttf') format('truetype');
+  font-weight: 400 600;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('Poppins-Regular.woff2') format('woff2'),
+       url('Poppins-Regular.woff') format('woff'),
+       url('Poppins-Regular.ttf') format('truetype');
+  font-weight: 300 500;
+  font-display: swap;
+  font-style: normal;
+}

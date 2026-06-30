@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home | SSMNT</title>
+  <meta name="description" content="Sri Sai Manasa Nature Tech Pvt. Ltd. — leading environmental consultants striving towards sustainable development." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body id="top">
+
+  <!-- icon sprite -->
+  <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M6 5h5v5"/></symbol>
+    <symbol id="i-right" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.04c-.25.7-1.45 1.34-2 1.42-.51.08-1.16.11-1.87-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.94-4.3-5.09-4.5-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.59-.37.79-.37.2 0 .39 0 .57.01.18.01.43-.07.67.51.25.6.84 2.07.91 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.47.13.65-.08.18-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.72.81 2.01.96.3.15.5.22.57.35.07.13.07.73-.18 1.43Z"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2h5l3 3v9H4z"/><path d="M9 2v3h3M8 8v4M6.5 10.5 8 12l1.5-1.5"/></symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="siteheader" id="siteheader">
+    <a href="#top" class="brand glass" aria-label="SSMNT — home">SS<b>MNT</b></a>
+    <div class="pill glass">
+      <nav class="pill-nav" id="pillnav" aria-label="Primary">
+        <span class="nav-ind" id="navInd"></span>
+        <a href="#top" class="active" data-nav>Home</a>
+        <a href="#welcome" data-nav>About</a>
+        <a href="#services" data-nav>Services</a>
+        <a href="#sectors" data-nav>Sectors</a>
+        <a href="#connect" data-nav>Careers</a>
+      </nav>
+      <div class="pill-cta">
+        <a href="#connect" class="btn">Request a Quote <span class="ico"><svg><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </div>
+    <button class="menu-btn glass" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="dropdown">
+      <span aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </header>
+
+  <!-- mobile dropdown -->
+  <div class="scrim" id="scrim"></div>
+  <nav class="dropdown glass" id="dropdown" aria-label="Mobile">
+    <a href="#top" data-close>Home <svg><use href="#i-right"/></svg></a>
+    <a href="#welcome" data-close>About <svg><use href="#i-right"/></svg></a>
+    <a href="#services" data-close>Services <svg><use href="#i-right"/></svg></a>
+    <a href="#sectors" data-close>Sectors <svg><use href="#i-right"/></svg></a>
+    <a href="#connect" data-close>Careers <svg><use href="#i-right"/></svg></a>
+    <a href="#connect" data-close style="margin-top:6px;background:var(--ink);color:#fff">Request a Quote <span style="opacity:1"><svg><use href="#i-arrow"/></svg></span></a>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-media" id="heroMedia">
+      <img src="assets/wind-turbines-mountains.jpg" alt="Wind turbines along a green mountain ridge above the clouds" fetchpriority="high" />
+    </div>
+    <div class="hero-spot" id="heroSpot"></div>
+    <div class="hero-grain"></div>
+
+    <div class="wrap">
+      <div class="hero-content">
+        <div class="hero-lead">
+          <p class="hero-h1">Leading the Way in <span class="soft">Environmental Consulting</span></p>
+          <div class="hero-actions">
+            <a href="#connect" class="btn">Request a Quote <span class="ico"><svg><use href="#i-arrow"/></svg></span></a>
+            <a href="#welcome" class="hero-scroll">Scroll to explore ↓</a>
+          </div>
+        </div>
+
+        <div class="hero-chips">
+          <div class="chip glass--dark" data-tilt>
+            <span class="big">15+</span>
+            <span class="lab">Years of multi-disciplinary environmental experience</span>
+          </div>
+          <div class="chip glass--dark" data-tilt>
+            <span class="big">2000+</span>
+            <span class="lab">Specialised industrial units served across India</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WELCOME / INTRO ============ -->
+  <section class="section" id="welcome">
+    <div class="wrap welcome-grid">
+      <div class="welcome-media" data-reveal>
+        <img src="assets/lake-with-trees.jpg" alt="A still lake mirroring forested hills at golden hour, with transmission lines in the distance" />
+        <div class="tag glass--dark"><b>Where industry meets ecology</b>Sustainable development, delivered responsibly.</div>
+      </div>
+      <div class="welcome-copy">
+        <h2 data-reveal data-d="1">Welcome to <b>SSMNT</b></h2>
+        <p data-reveal data-d="2"><em>Sri Sai Manasa Nature Tech Pvt. Ltd.</em>, is a well-acclaimed and industry recognized environmental consultancy firm, with multi-disciplinary environmental services delivery experience of 15 years. This team has successfully provided <strong>Environmental Impact Assessment Solutions</strong> to more than 2000 specialised industrial units, covering more than 35 areas, all of which have contributed to their tangible business growth and credibility in this industry today. The team at SSMNT is forever committed to support <strong>Green Initiatives</strong> and promote <strong>Sustainable Development</strong> by partnering with reputed industries and business houses such as yours.</p>
+        <a href="#welcome" class="link" data-reveal data-d="3">Know More <svg><use href="#i-right"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="wrap">
+      <div class="stats-grid glass" data-reveal>
+        <div class="stat"><div class="num" data-count="100" data-suffix="%">0<i>%</i></div><div class="lab">Client Satisfaction</div></div>
+        <div class="stat"><div class="num" data-count="2000" data-suffix="+">0<i>+</i></div><div class="lab">Projects Completed</div></div>
+        <div class="stat"><div class="num" data-count="12" data-suffix="+">0<i>+</i></div><div class="lab">Sectors Accredited</div></div>
+        <div class="stat"><div class="num" data-count="15" data-suffix="+">0<i>+</i></div><div class="lab">Years of Experience</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHO / WHAT / WHY ============ -->
+  <section class="section band-green">
+    <div class="wrap">
+      <div class="www-head">
+        <h2 data-reveal>A consultancy built on <br>expertise and trust.</h2>
+      </div>
+      <div class="www-grid">
+        <article class="www-card" data-reveal>
+          <span class="www-num">01</span>
+          <h3>Who we are?</h3>
+          <p>SSMNT Group is an accredited environmental consulting firm founded in 2005. We carry out EIA studies and obtaining environmental clearances. We work with our clients to provide them with a wide range of services.</p>
+          <span class="dot"><svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+        </article>
+        <article class="www-card" data-reveal data-d="1">
+          <span class="www-num">02</span>
+          <h3>What we do?</h3>
+          <p>We provide integrated environmental services that are delivered on a turn key basis with end to end planning and responsible delivery.</p>
+          <span class="dot"><svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+        </article>
+        <article class="www-card" data-reveal data-d="2">
+          <span class="www-num">03</span>
+          <h3>Why choose us?</h3>
+          <p>We possess more than 30 domain experts and Subject-matter experts with Doctorates, Post-Doctorates and Environmental Engineers, each of them having a distinct track record in Environmental Consulting.</p>
+          <span class="dot"><svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SUSTERA GLOBAL ============ -->
+  <section class="section sustera" id="sustera">
+    <div class="wrap">
+      <div class="sustera-card" data-reveal>
+        <img src="assets/flower-dome-garden-greenhouse-forest-travel.jpg" alt="Lush climate-controlled greenhouse dome filled with green planting" />
+        <div class="sustera-inner">
+          <div class="sustera-logo"><b></b>Sustera Global</div>
+          <span class="eyebrow">From the SSMNT Ecosystem</span>
+          <h2>Introducing Sustera Global</h2>
+          <p>An independent ESG and sustainability advisory firm — helping organisations build credible, measurable Net Zero strategies grounded in operational reality.</p>
+          <div class="sustera-actions">
+            <a href="#sustera" class="btn btn--light">Learn More <span class="ico"><svg><use href="#i-arrow"/></svg></span></a>
+            <a href="https://susteraglobal.com" target="_blank" rel="noopener" class="link" style="color:#fff">Visit Website <svg><use href="#i-right"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OUR SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="services-head">
+        <div>
+          <span class="eyebrow" data-reveal>Our Services</span>
+          <h2 data-reveal data-d="1" style="margin-top:1rem">What we deliver</h2>
+        </div>
+        <p data-reveal data-d="2">SSMNT has offered its consultancy services for more than 5000 clientele across India in the following areas:</p>
+      </div>
+
+      <div class="services-list" id="servicesList" data-reveal>
+        <div class="srv-col">
+          <div class="srv">
+            <button class="srv-row"><span class="idx">01</span><span class="name">Environmental Impact Assessment (EIA)</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/wind-turbines-mountains.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">02</span><span class="name">Environmental Management Plan (EMP) Studies</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/lake-with-trees.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">03</span><span class="name">Preparation of Mining Plans</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/wide-angle-shot-excavation-machines-lookout-jackerath-garzweiler-skywalk-germany.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">04</span><span class="name">Environmental Social Impact Assessment (ESIA) Studies</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/cityscape-wuxi.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">05</span><span class="name">Socioeconomic Impact Assessment (SIA) Studies</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/field-with-peafowls-it-surrounded-by-trees-grass-sunlight.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">06</span><span class="name">Ecology &amp; Biodiversity Studies</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/beautiful-peacock-with-closed-tail-forest-with-lush-trees.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">07</span><span class="name">ESG (Environmental, Social and Governance) Reporting</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/flower-dome-garden-greenhouse-forest-travel.jpg" alt="" /></div></div></div>
+          </div>
+        </div>
+        <div class="srv-col">
+          <div class="srv">
+            <button class="srv-row"><span class="idx">08</span><span class="name">BRSR (Business Responsibility &amp; Sustainability Reporting)</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/lab-technicians-talking-video-call-with-professional-chemist-doctor-explaning-vaccine-reactions.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">09</span><span class="name">Environmental Techno Legal and Advisory Services</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/truck-highway-sunny-sky.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">10</span><span class="name">CRZ Clearances</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/beautiful-silhouette-port-machinery-sunset.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">11</span><span class="name">Due Diligence Studies</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/lake-with-trees.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">12</span><span class="name">Risk Assessment Studies</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/wide-angle-shot-excavation-machines-lookout-jackerath-garzweiler-skywalk-germany.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">13</span><span class="name">Environmental Compliance Auditing</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/cityscape-wuxi.jpg" alt="" /></div></div></div>
+          </div>
+          <div class="srv">
+            <button class="srv-row"><span class="idx">14</span><span class="name">Environmental Audit / Waste Audit</span><span class="srv-ico"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="srv-detail"><div class="srv-detail-inner"><div class="srv-media"><img loading="lazy" src="assets/flower-dome-garden-greenhouse-forest-travel.jpg" alt="" /></div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="services-foot" data-reveal>
+        <a href="#connect" class="btn btn--ghost">Request a Quote <span class="ico"><svg><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MID-PAGE CTA ============ -->
+  <section class="section ctastrip">
+    <div class="wrap">
+      <div class="ctastrip-inner" data-reveal>
+        <div>
+          <h2>Got a Question?</h2>
+          <p class="sub">Talk to our environmental experts — we usually reply the same day.</p>
+        </div>
+        <div class="ctastrip-actions">
+          <a class="btn" href="https://wa.me/919966661485?text=Hi%2C%20I%20am%20interested%20in%20your%20environmental%20consulting%20services%20and%20would%20like%20more%20information.%20Thank%20you!" target="_blank" rel="noopener">Contact us on WhatsApp <span class="ico"><svg><use href="#i-wa"/></svg></span></a>
+          <a class="btn btn--light" href="ssmntgroup-brochure.pdf" target="_blank" rel="noopener">Download our brochure <span class="ico"><svg><use href="#i-doc"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTORS WE SERVE ============ -->
+  <section class="section" id="sectors">
+    <div class="wrap">
+      <div class="sectors-head">
+        <div>
+          <span class="eyebrow" data-reveal>Sectors We Serve</span>
+          <h2 data-reveal data-d="1" style="margin-top:1rem">Twelve industries.<br>One standard of rigour.</h2>
+        </div>
+        <p data-reveal data-d="2">Select a sector to preview the landscape we work in — and the exact services we deliver there.</p>
+      </div>
+
+      <div class="sectors">
+        <!-- preview -->
+        <div class="sector-preview glass" data-reveal>
+          <div class="frame" id="sectorFrame">
+            <img data-img="0" class="show" src="assets/wide-angle-shot-excavation-machines-lookout-jackerath-garzweiler-skywalk-germany.jpg" alt="Wide-angle view of excavation machines at an open-cast mine" />
+            <img data-img="1" src="assets/beautiful-silhouette-port-machinery-sunset.jpg" alt="Silhouette of port machinery at sunset" />
+            <img data-img="2" src="assets/cityscape-wuxi.jpg" alt="Industrial cityscape at dusk" />
+            <img data-img="3" src="assets/beautiful-silhouette-port-machinery-sunset.jpg" alt="Heavy industrial machinery silhouette" />
+            <img data-img="4" src="assets/wide-angle-shot-excavation-machines-lookout-jackerath-garzweiler-skywalk-germany.jpg" alt="Large-scale earthworks and machinery" />
+            <img data-img="5" src="assets/beautiful-silhouette-port-machinery-sunset.jpg" alt="Refinery-scale industrial silhouette" />
+            <img data-img="6" src="assets/lab-technicians-talking-video-call-with-professional-chemist-doctor-explaning-vaccine-reactions.jpg" alt="Lab technicians discussing chemical analysis" />
+            <img data-img="7" src="assets/truck-highway-sunny-sky.jpg" alt="Transport truck on a highway under a clear sky" />
+            <img data-img="8" src="assets/cityscape-wuxi.jpg" alt="Dense urban industrial estate" />
+            <img data-img="9" src="assets/field-with-peafowls-it-surrounded-by-trees-grass-sunlight.jpg" alt="Open green field with peafowl surrounded by trees" />
+            <img data-img="10" src="assets/cityscape-wuxi.jpg" alt="Large construction skyline" />
+            <img data-img="11" src="assets/beautiful-peacock-with-closed-tail-forest-with-lush-trees.jpg" alt="Peacock in a lush forest of green trees" />
+          </div>
+          <div class="cap"><span class="pn" id="capNum">01</span><span class="ct" id="capName">Mining</span></div>
+        </div>
+
+        <!-- list -->
+        <div class="sector-list" id="sectorList">
+          <div class="sector active" data-sector="0">
+            <button class="sector-row"><span class="si">01</span><span class="sn">Mining</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Mine Planning</li>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="1">
+            <button class="sector-row"><span class="si">02</span><span class="sn">Offshore/Onshore Oil and Gas</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="2">
+            <button class="sector-row"><span class="si">03</span><span class="sn">Thermal Power Plants</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+              <li>Hydrogeological studies- Ground water mapping CGWA permissions</li>
+              <li>STP/ETP/ ZLD/CETP design - concept to commissioning on turnkey execution</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="3">
+            <button class="sector-row"><span class="si">04</span><span class="sn">Metallurgical Industries (Ferrous &amp; Non-Ferrous)</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+              <li>Hydrogeological studies- Ground water mapping CGWA permissions</li>
+              <li>STP/ETP/ ZLD/CETP design - concept to commissioning on turnkey execution</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="4">
+            <button class="sector-row"><span class="si">05</span><span class="sn">Cement Plants</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+              <li>Hydrogeological studies- Ground water mapping CGWA permissions</li>
+              <li>STP/ETP/ ZLD/CETP design - concept to commissioning on turnkey execution</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="5">
+            <button class="sector-row"><span class="si">06</span><span class="sn">Petroleum Refining Industry</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+              <li>TP/ETP/ ZLD/CETP design - concept to commissioning on turnkey execution</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="6">
+            <button class="sector-row"><span class="si">07</span><span class="sn">Synthetic Organic Chemicals Industry</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+              <li>Hydrogeological studies- Ground water mapping CGWA permissions</li>
+              <li>STP/ETP/ ZLD/CETP design - concept to commissioning on turnkey execution</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="7">
+            <button class="sector-row"><span class="si">08</span><span class="sn">Oil &amp; Gas Transportation Pipeline</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="8">
+            <button class="sector-row"><span class="si">09</span><span class="sn">Industrial Estates/Parks</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+              <li>Hydrogeological studies- Ground water mapping CGWA permissions</li>
+              <li>STP/ETP/ ZLD/CETP design - concept to commissioning on turnkey execution</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="9">
+            <button class="sector-row"><span class="si">10</span><span class="sn">Solid Waste Management</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+              <li>Hydrogeological studies- Ground water mapping CGWA permissions</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="10">
+            <button class="sector-row"><span class="si">11</span><span class="sn">Large Construction Projects</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>CRZ Clearances</li>
+              <li>Hydrogeological studies- Ground water mapping CGWA permissions</li>
+              <li>STP/ETP/ ZLD/CETP design - concept to commissioning on turnkey execution</li>
+            </ul></div></div>
+          </div>
+
+          <div class="sector" data-sector="11">
+            <button class="sector-row"><span class="si">12</span><span class="sn">Townships and Area Development Projects</span><span class="sp"><svg><use href="#i-plus"/></svg></span></button>
+            <div class="sector-detail"><div class="sector-detail-inner"><ul>
+              <li>Environmental Impact Assessment studies (EIA studies)</li>
+              <li>Forest and Wild life Clearance - No- Objection Certificates from Forest Diversion for Non-Forest Land</li>
+              <li>Hydrogeological studies- Ground water mapping CGWA permissions</li>
+              <li>STP/ETP/ ZLD/CETP design - concept to commissioning on turnkey execution</li>
+            </ul></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLIENTS ============ -->
+  <section class="section band-sage" id="clients">
+    <div class="wrap">
+      <div class="clients-head">
+        <div>
+          <span class="eyebrow" data-reveal>Our Clients</span>
+          <h2 data-reveal data-d="1" style="margin-top:1rem">Trusted across India</h2>
+        </div>
+        <a href="#clients" class="link" data-reveal data-d="2">View All <svg><use href="#i-right"/></svg></a>
+      </div>
+    </div>
+
+    <div class="marquee" data-reveal aria-hidden="true">
+      <div class="marquee-track">
+        <span class="logo-cell">TSMDC</span><span class="logo-cell">Amara Raja Group</span><span class="logo-cell">Reliance Industries Ltd.</span><span class="logo-cell">Feedback Infra</span><span class="logo-cell">Trimax Bio Sciences</span><span class="logo-cell">ira</span><span class="logo-cell">Jaagruthi Group</span><span class="logo-cell">Dhivya Shree Shakthi</span><span class="logo-cell">Colgate - Palmolive</span><span class="logo-cell">SoftBank</span><span class="logo-cell">IndianOil</span><span class="logo-cell">Star Wire (India) Ltd.</span>
+        <span class="logo-cell">TSMDC</span><span class="logo-cell">Amara Raja Group</span><span class="logo-cell">Reliance Industries Ltd.</span><span class="logo-cell">Feedback Infra</span><span class="logo-cell">Trimax Bio Sciences</span><span class="logo-cell">ira</span><span class="logo-cell">Jaagruthi Group</span><span class="logo-cell">Dhivya Shree Shakthi</span><span class="logo-cell">Colgate - Palmolive</span><span class="logo-cell">SoftBank</span><span class="logo-cell">IndianOil</span><span class="logo-cell">Star Wire (India) Ltd.</span>
+      </div>
+    </div>
+    <div class="marquee rev" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="logo-cell">MaxCure Hospitals</span><span class="logo-cell">NTPC</span><span class="logo-cell">MUPPA</span><span class="logo-cell">Sanvi Infro Projects Pvt. Ltd.</span><span class="logo-cell">Cybercity Builders</span><span class="logo-cell">My Pi</span><span class="logo-cell">L&amp;T</span><span class="logo-cell">EMPEE</span><span class="logo-cell">My Home Group</span><span class="logo-cell">Tulip Granites Pvt Ltd.</span><span class="logo-cell">PSR</span><span class="logo-cell">Berry Metal Company</span>
+        <span class="logo-cell">MaxCure Hospitals</span><span class="logo-cell">NTPC</span><span class="logo-cell">MUPPA</span><span class="logo-cell">Sanvi Infro Projects Pvt. Ltd.</span><span class="logo-cell">Cybercity Builders</span><span class="logo-cell">My Pi</span><span class="logo-cell">L&amp;T</span><span class="logo-cell">EMPEE</span><span class="logo-cell">My Home Group</span><span class="logo-cell">Tulip Granites Pvt Ltd.</span><span class="logo-cell">PSR</span><span class="logo-cell">Berry Metal Company</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOTTOM CTA ============ -->
+  <section class="section ctastrip" id="connect">
+    <div class="wrap">
+      <div class="ctastrip-inner" data-reveal>
+        <div>
+          <h2>Connect with us today!</h2>
+          <p class="sub">Partner with SSMNT for end-to-end environmental clearance and compliance.</p>
+        </div>
+        <div class="ctastrip-actions">
+          <a class="btn" href="https://wa.me/919966661485?text=Hi%2C%20I%20am%20interested%20in%20your%20environmental%20consulting%20services%20and%20would%20like%20more%20information.%20Thank%20you!" target="_blank" rel="noopener">Contact us on WhatsApp <span class="ico"><svg><use href="#i-wa"/></svg></span></a>
+          <a class="btn btn--light" href="ssmntgroup-brochure.pdf" target="_blank" rel="noopener">Download our brochure <span class="ico"><svg><use href="#i-doc"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="b">SS<b>MNT</b></a>
+          <p>Sri Sai Manasa Nature Tech Pvt. Ltd. — environmental consultants striving towards sustainable development.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <nav class="footer-links">
+            <a href="#top">Home</a>
+            <a href="#welcome">About</a>
+            <a href="#services">Services</a>
+            <a href="#connect">Careers</a>
+            <a href="#sectors">Sectors</a>
+            <a href="#clients">Clients</a>
+            <a href="https://susteraglobal.com" target="_blank" rel="noopener">Sustera Global</a>
+          </nav>
+        </div>
+
+        <div>
+          <h4>Contact Us</h4>
+          <div class="contact-row">
+            <span class="ci"><span class="k">Email</span>
+              <a href="mailto:info@ssmntgroup.com">info@ssmntgroup.com</a> ·
+              <a href="mailto:info@ssmntech.com">info@ssmntech.com</a> ·
+              <a href="mailto:info@kiwisecolabs.com">info@kiwisecolabs.com</a>
+            </span>
+            <span class="ci"><span class="k">WhatsApp</span>
+              <a href="https://wa.me/919966661485" target="_blank" rel="noopener">+91 9966661485</a>
+            </span>
+            <span class="ci"><span class="k">Phone</span>
+              <a href="tel:04023816333">040-23816333</a>, <a href="tel:04023706222">040-23706222</a>, <a href="tel:+919966661485">+919966661485</a>, <a href="tel:+919010549549">+919010549549</a>, <a href="tel:+919966230336">+919966230336</a>
+            </span>
+            <span class="ci"><span class="k">Address</span>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=Sri+Sai+Manasa+Nature+Tech+Pvt.+Ltd.,+73+%26+74,+Kalyan+Nagar+Phase+1,+AG+Colony,+Hyderabad,+Telangana+500873" target="_blank" rel="noopener">Sri Sai Manasa Nature Tech Pvt. Ltd., Flat No 74/A, Central Bank Building, Kalyan Nagar, Hyderabad – 500038, Telangana, India</a>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>SSMNT Group Pvt. Ltd. © 2026 All Rights Reserved</span>
+        <span>Striving towards sustainable development.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
